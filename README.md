@@ -20,9 +20,9 @@
 | Đề cương nghiên cứu (PDF) | Đang hoàn thiện |
 | Slide thuyết trình (PDF) | Đang hoàn thiện |
 | Poster A3 (PDF) | Đang hoàn thiện |
-| Video thuyết trình trên YouTube (tối đa 5 phút) | Đang hoàn thiện |
+| Video thuyết trình | [Xem trên YouTube](https://www.youtube.com/watch?v=3PHypTk_Hh0) |
 
-Link từng tài liệu sẽ được thêm vào bảng khi tải lên.
+Link các tài liệu còn lại sẽ được thêm vào bảng khi tải lên.
 
 ---
 
