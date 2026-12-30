@@ -15,14 +15,12 @@
 
 ## Tài liệu nộp
 
-| Sản phẩm | Trạng thái |
+| Sản phẩm | Liên kết |
 |---|---|
-| Đề cương nghiên cứu (PDF) | Đang hoàn thiện |
-| Slide thuyết trình (PDF) | Đang hoàn thiện |
-| Poster A3 (PDF) | Đang hoàn thiện |
+| Đề cương nghiên cứu | [Xem PDF](LeThuanHieu-CS2205.AUG2026.DeCuong.FinalReport.Doc.pdf) |
+| Slide thuyết trình | [Xem PDF](LeThuanHieu-CS2205.AUG2026.DeCuong.FinalReport.Slide.pdf) |
+| Poster A3 | [Xem PDF](LeThuanHieu-CS2205.AUG2026.DeCuong.FinalReport.Poster.pdf) |
 | Video thuyết trình | [Xem trên YouTube](https://www.youtube.com/watch?v=3PHypTk_Hh0) |
-
-Link các tài liệu còn lại sẽ được thêm vào bảng khi tải lên.
 
 ---
 
@@ -159,8 +157,9 @@ Kết quả được phân tách theo INTER/INTRA, thuộc tính và mật độ
 ```
 CS2205.AUG2026/
 ├── README.md
+├── LeThuanHieu-CS2205.AUG2026.DeCuong.FinalReport.Doc.pdf       # Đề cương nghiên cứu
+├── LeThuanHieu-CS2205.AUG2026.DeCuong.FinalReport.Slide.pdf     # Slide thuyết trình
+├── LeThuanHieu-CS2205.AUG2026.DeCuong.FinalReport.Poster.pdf    # Poster A3
 └── assets/
     └── pipeline.png      # Hình 1: quy trình kiểm chứng theo cụm
 ```
-
-Đề cương, slide và poster (PDF) sẽ được thêm vào thư mục gốc khi hoàn thiện.
